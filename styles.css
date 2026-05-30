@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+@font-face {
+    font-family: "journal";
+    src: 
+        url("./fonts/journal/journal_web/Journal.woff2") format("woff2"),
+        url("./fonts/journal/journal_web/Journal.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    display: flex;
+    background-color: #eee2df;
+}
+
+#left-body #left-background-image {
+    height: 100vh;
+    width: 30vw;
+    object-fit: cover;
+}
+
+#right-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100vw;
+}
+
+/* body {
+    height: 100vh;
+    width: 100vw;
+    background-color: #eee2df;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+body #left-background {
+    object-fit: cover;
+    width: 30vw;
+    height: 100vh;
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    top: 0;
+} */
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo {
+    display: flex;
+}
+
+div #logo-image {
+    height: 100px;
+    width: auto;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+div #logo-text {
+    font-family: "journal", sans-serif;
+    color: #c051a5;
+    text-align: center;
+    font-size: 5rem;
+    cursor: pointer;
+}
+
+div #logo-text:hover {
+    color: #131627;
+}
