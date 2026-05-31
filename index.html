@@ -9,21 +9,73 @@
 
 <body>
     <div id="left-body">
-        <img id="left-background-image" src="./pictures/flower_left_image_body.png" alt="">
+        <img id="left-background-image" src="./pictures/flower_left_image_body.png" alt="background picture of flowers">
     </div>
     <div id="right-body">
         <header>
             <div id="logo">
                 <img src="./pictures/logo.png" alt="a logo that consists of a girl with a lanturn in starry river" id="logo-image">
-                <h1 id="logo-text">Welcome</h1>
+                <h1 id="logo-text">Otherworldy Garden</h1>
             </div>
         </header>
         <main>
-            Main
+            <div id="main">
+                <div class="main-text">
+                    Welcome To The Otherworldy Garden Registration Page.
+                    Sign Up and You Will Get Exclusive Gardening Kit That Has Been Directly
+                    Imported From Another World. If You Are Lucky You Might Even Get a Chance
+                    To Find Seed of The "World Tree" or "Yggdrasil" or Maybe Even Both.
+                </div>
+                <div class="main-text">What Are You Waiting For Sign Up Now!</div>
+                <div id="main-form">
+                    <form action="null" method="post">
+
+                        <div id="form-info">
+                            <div id="left-side-form">
+                                <div class="form-element">
+                                    <label for="first-name">FIRST NAME (*)</label>
+                                    <input type="text" id="first-name" name="first_name" required autocomplete="off">
+                                </div>
+
+                                <div class="form-element">
+                                    <label for="email">EMAIL (*)</label>
+                                    <input type="email" id="email" name="email" required autocomplete="off">
+                                </div>
+
+                                <div class="form-element">
+                                    <label for="password">PASSWORD (*)</label>
+                                    <input type="password" id="password" name="password" required autocomplete="off">
+                                </div>
+                            </div>
+
+                            <div id="right-side-form">
+                                <div class="form-element">
+                                    <label for="last-name">LAST NAME</label>
+                                    <input type="text" id="last-name" name="last_name" placeholder="optional" autocomplete="off">
+                                </div>
+
+                                <div class="form-element">
+                                    <label for="phone">PHONE NUMBER</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="optional" autocomplete="off">
+                                </div>
+
+                                <div class="form-element">
+                                    <label for="password">CONFIRM PASSWORD (*)</label>
+                                    <input type="password" id="password" name="password" required autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button type="submit">Create Account</button>
+                        </div>
+
+                        <div>Already have an account? <a href="">Log in</a></div>
+
+                    </form>
+                </div>
+            </div>
         </main>
-        <footer>
-            Footer
-        </footer>
     </div>
 </body>
 

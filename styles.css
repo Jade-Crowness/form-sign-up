@@ -3,6 +3,25 @@
     padding: 0;
     margin: 0;
     border: 0;
+    font-family: sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 100%;
+    padding: 3px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+label {
+    width: 100%;
+    display: inline-block;
+    font-family: inherit;
+    padding: 3px;
 }
 
 @font-face {
@@ -10,14 +29,34 @@
     src: 
         url("./fonts/journal/journal_web/Journal.woff2") format("woff2"),
         url("./fonts/journal/journal_web/Journal.woff") format("woff");
-    font-weight: bold;
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "cute";
+    src: 
+        url("./fonts/cute/Cute_Font.woff2") format("woff2"),
+        url("./fonts/cute/Cute_Font.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "aesthetic";
+    src: 
+        url("./fonts/aesthetic/Aesthetic-Regular.woff2") format("woff2"),
+        url("./fonts/aesthetic/Aesthetic-Regular.woff") format("woff");
+    font-weight: normal;
     font-style: normal;
     font-display: swap;
 }
 
 body {
     display: flex;
-    background-color: #eee2df;
+    background-color: #d1d1d6;
 }
 
 #left-body #left-background-image {
@@ -29,30 +68,10 @@ body {
 #right-body {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    align-items: center;
     width: 100vw;
-}
-
-/* body {
     height: 100vh;
-    width: 100vw;
-    background-color: #eee2df;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    overflow: hidden;
-    position: relative;
 }
-
-body #left-background {
-    object-fit: cover;
-    width: 30vw;
-    height: 100vh;
-    position: absolute;
-    z-index: -1;
-    left: 0;
-    top: 0;
-} */
 
 header {
     display: flex;
@@ -82,4 +101,77 @@ div #logo-text {
 
 div #logo-text:hover {
     color: #131627;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+div .main-text {
+    font-family: "cute", sans-serif;
+    color: green;
+    width: 80%;
+    text-wrap: wrap;
+    font-size: 2rem;
+    text-align: center;
+    padding: 10px;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid #114665;
+    box-shadow: 0 0 10px #114665;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+
+div[id="form-info"] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-element {
+    padding-bottom: 16px;
+}
+
+label {
+    color: #730f32;
+    font-family: "aesthetic", sans-serif;
+}
+
+input {
+    font-family: sans-serif;
+    border-radius: 3px;
+}
+
+button[type="submit"] {
+    font-family: sans-serif;
+    padding: 10px 30px 10px 30px;
+    border-radius: 25px;
+}
+
+button[type="submit"]:hover {
+    background-color: #16202b;
+    color: aliceblue;
+}
+
+a {
+    font-family: sans-serif;
+    color: #7b445a;
+    text-decoration: none;
+
+}
+
+input[type="password"]:user-invalid, input[type="email"]:user-invalid {
+    border: 1px solid #c051a5;
+    box-shadow: 0 0 10px #c471c8;
 }
