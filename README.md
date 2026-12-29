@@ -1,9 +1,7 @@
 # Project Description
-I created this project to understand how form works and how to build one using HTML and designed it with CSS.   
-Furthermore, this project taught me how I can use different types of fonts on a site. There isn't much gimwick      
-to this. This site isn't compatible with phone browser because at this point I still haven't learned how to work    
-with different types of devices, this one is best experienced using desktop browsers.
+This project was created when I was learning how to apply form on webpage and how to use fonts outside of system.   
+This webpage is not compatible with phone browsers, you can experienced it better on desktop web browsers. 
 
 # Objectives
-I. Creating forms using HTML.   
-II. Using different types of fonts on webpage (excluding system fonts).
+I. Form in webpage.   
+II. Application of external fonts (excluding system fonts).
